@@ -1,17 +1,7 @@
 """
 =============================================================
   CRIME ANALYTICS — FULL PYTHON SCRIPT
-  Topic : Using Data Science to Limit Crimes and Analytics
-  Course: Introduction to Data Science (PBL MTE Assessment)
-  Prof  : Dr. Ashish Sharma, SCSE
-=============================================================
-
-  HOW TO RUN
-  ----------
-  1. Place this file in the same folder as cleaned_crime_data.csv
-  2. pip install pandas numpy scikit-learn matplotlib seaborn
-  3. python crime_analytics_full.py
-     -- OR open in Jupyter Notebook and run cell by cell
+  
 =============================================================
 """
 
